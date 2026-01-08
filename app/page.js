@@ -201,14 +201,6 @@ export default function Home() {
               >
                 GitHub Profile
               </a>
-              <a
-                href="https://portfolio-renato.vercel.app"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-8 py-4 border border-slate-600 hover:border-blue-400 rounded-lg font-semibold transition-colors"
-              >
-                My Portfolio
-              </a>
             </div>
 
             {/* Email as text */}
